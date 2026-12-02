@@ -58,19 +58,57 @@ def demo4_floor_and_mod():
     print("Screen time:", screenHours, "hours and", screenMinutes, "minutes")
 
 
+    # convert a video lenngth in seconds to minutes and seconds
+    videoLength = 754
+    minutes = videoLength // 60
+    seconds = videoLength % 60
+    print("Video length:", minutes, "min", seconds, "sec")
+
+    # digit tricks
+    n = 2026
+    print("Last digit:", n % 10 ) # 6
+    print("without last digit:", n // 10) # 202
+    print("Even? remainder is:", n % 2) # 0
+
+
 
 demo4_floor_and_mod()
 
 
 
+# demo 5 - built-in functions 
+print("\n\nBuilt-in functions:")
+def demo5_built_in():
+    from math import sqrt, pi
 
-import math
-radius = math.sqrt(50)
-print(round(math.pi * radius ** 2, 2))
+    # built in functions: no import needed
+    print("abs(-42) =", abs(-42)) # 42
+    print("round(3.14159) =", round(3.14159)) # 3 
+    print("round(3.14159, 3) =", round(3.14159, 3)) # 3.142
+    print("52, 64, 37, 89, 34 =", max(52, 64, 37, 89, 34)) # 89
+    print("52, 64, 37, 89, 34 =", min(52, 64, 37, 89, 34)) # 34
 
-from math import *
-radius = sqrt(50)
-print(round(pi * radius ** 2, 2))
+
+    # math module functions: must be imported
+    a = 3
+    b = 4
+    hypotenuse = sqrt(a**2 + b**2)
+    print("Hypotenuse:", hypotenuse) # 5.0
+
+    print("\n\nFind the area of a circle.")
+    radius = 2.5
+    area = pi * radius ** 2
+    print("Circle area:", round(area, 2))
+
+    print("\n\nRoundoff error: binary cannot store 4.35 exactly")
+    price = 4.35
+    quantity = 100
+    total = price * quantity
+    print("Total:", total) 
+    print("rounded:", round(total, 2)) 
+
+
+
 
 
     
